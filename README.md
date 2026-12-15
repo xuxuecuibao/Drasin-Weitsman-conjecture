@@ -1,4 +1,4 @@
-# A complete solution of the Drasin–Weitsman conjecture on the sum of deficiencies
+# A complete solution of the conjecture of David Drasin and Allen Weitsman on the sum of deficiencies
 
 **Xuecuibao Xu**  
 School of Mathematics, Shandong University, Jinan, China
@@ -7,12 +7,13 @@ School of Mathematics, Shandong University, Jinan, China
 
 ## Abstract
 
-I disprove the conjecture of Drasin and Weitsman [*Meromorphic functions with large sums of deficiencies*, Advances in Mathematics **15** (1975), 93–126] by constructing meromorphic functions with exactly three deficient values. The main result is the asymptotic formula
+For a nonconstant meromorphic function $f$ in the plane, Rolf Nevanlinna’s defect relation gives $D(f):=\sum_{a\in\widehat{\mathbb{C}}}\delta(a,f)\leq 2$. How far can one lower the bound $2$ by prescribing the order of $f$? In 1975 David Drasin and Allen Weitsman conjectured a sharp bound for every order $\rho>1$ [*[Meromorphic functions with large sums of deficiencies](https://doi.org/10.1016/0001-8708%2875%2990126-7)*, Advances in Mathematics **15** (1975), 93–126]. In their [survey](https://arxiv.org/pdf/0801.0692#page=11), Alexandre Eremenko and James Langley noted that the sharp bound remained unknown for prescribed order or lower order greater than one. The conjecture appears as Problem 1.26 in *[Research Problems in Function Theory](https://doi.org/10.1007/978-3-030-25165-9_1)*, where Alexandre Eremenko emphasizes the difficulties that arise when the order is prescribed. For more than half a century, little progress was reported toward settling the conjecture in full generality.
 
-```math
-\lim_{\rho\to\infty} \rho\left( 2-\sup_{\mathrm{ord}\,f=\rho} \sum_{a\in\widehat{\mathbb{C}}}\delta(a,f) \right)=0,
-```
+In this paper I give a complete solution to Problem 1.26 by constructing counterexamples. A consequence of particular importance for Nevanlinna theory is that the universal bound $2$ remains sharp to within $o\bigl(\frac{1}{\rho}\bigr)$ even when the order $\rho$ is prescribed exactly. More precisely, I prove that
 
-where the supremum is taken over all meromorphic functions on $\mathbb{C}$ of order $\rho$. The same formula holds when the lower order is prescribed instead. In particular, for every fixed $0<\tau\leq\frac{1}{2}$, the conjecture fails at every sufficiently large order $\rho$ satisfying $\mathrm{dist}(2\rho,\mathbb{Z})\geq\tau$.
+$$
+\lim_{\rho\to\infty}
+\rho\left(2-\sup_{\operatorname{ord} f=\rho} D(f)\right)=0.
+$$
 
-These results address a longstanding extremal problem in Nevanlinna theory, highlighted by Eremenko and Langley, concerning the sharp upper bound for the sum of deficiencies in terms of the order or lower order. The gap between Nevanlinna’s universal bound and the optimal deficiency sum is shown to be $o\left(\frac{1}{\rho}\right)$, improving upon the $O\left(\frac{1}{\rho}\right)$ estimate implicit in the examples of Drasin and Weitsman. Thus, although Drasin’s rigidity theorem forces the order of a finite-order meromorphic function with deficiency sum two to be a half-integer, the optimal deficiency sum approaches two substantially faster than conjectured, even along orders that remain a fixed positive distance from the half-integers.
+The same limit holds for prescribed lower order. Thus no sequence of orders tending to infinity, however sparse, admits a uniform bound $D(f)\leq 2-\frac{c}{\rho}$ with a fixed $c>0$. Such a bound fails even for functions whose only deficient values are $0$, $1$ and $\infty$, all of equal deficiency. In particular, for each fixed $0<\tau\leq\frac{1}{2}$, the conjecture fails at every sufficiently large order $\rho$ satisfying $\operatorname{dist}(2\rho,\mathbb{Z})\geq\tau$. This settles one of the most challenging and long-standing open problems in Nevanlinna theory.
